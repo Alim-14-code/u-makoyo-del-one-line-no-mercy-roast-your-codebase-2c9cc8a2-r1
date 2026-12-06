@@ -1,0 +1,1 @@
+One Line, No Mercy: Roast Your Codebase (make.fun) — write one brutally honest, funny line (max 180 chars) roasting a messy codebase or side project, naming a specific flaw: 47 utils folders, a nine-argument doStuff, and a README that still says coming soon after three years. Node 22 main.ts writes the line to /output/entry.txt.
